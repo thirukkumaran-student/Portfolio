@@ -511,9 +511,11 @@ const PROJECTS = [
     category: 'App',
     title: 'Weather App',
     shortDesc: 'An application for checking weather conditions.',
-    tech: ['[Add tech stack]'],
+    tech: ['HTML', 'CSS', 'JavaScript'],
     github: 'https://github.com/yourusername/weather-app',
-    highlights: ['[Add: API used, features like forecasts/location search]'],
+    highlights: ['Built a responsive weather dashboard consuming the OpenWeather REST API, displaying real-time temperature, humidity, and live conditions for any searched city.',
+      'Implemented asynchronous data fetching with the Fetch API and async/await, including error handling for invalid city names and failed network requests',
+      'Designed a mobile-first responsive layout with Bootstrap, tested across mobile, tablet, and desktop breakpoints'],
       screenshots : [
       weather1,
       weather2,
